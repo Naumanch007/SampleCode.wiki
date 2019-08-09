@@ -1,0 +1,8 @@
+Follow the steps to run the code successfully.
+php artisan migrate
+
+php artisan db:seed
+
+npm run dev
+
+php artisan serve
